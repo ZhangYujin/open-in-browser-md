@@ -1,0 +1,1 @@
+实现一个Vs code的插件，能够在 markdown文件 点击右键的时候选项中显示 open in browser, 并一键在本地的 chrome 浏览器（必须是 chrome 浏览器而不是默认浏览器）打开文档，在浏览器中是直接打开 markdown 文档，不需要转换成 html 等其他格式，具体显示依赖浏览器插件

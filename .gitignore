@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+*.vsix
+node_modules/
+out/
+dist/
+.vscode-test/
+*.log
+tmp/
+temp/
